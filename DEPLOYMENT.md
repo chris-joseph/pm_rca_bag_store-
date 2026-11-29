@@ -43,19 +43,29 @@ flowchart LR
 ### Step 3: Configure Build Pack & Ports
 Coolify will inspect the repository:
 1. **Build Pack**: Ensure **Dockerfile** is selected (Coolify automatically detects the `Dockerfile` at the root of this repo).
-2. **Ports Exposes**: Set to `80`.
+2. **Ports Exposes**: Set to **`80`** (Nginx container listens internally on port 80).
 3. **Healthcheck**: Coolify will automatically recognize the healthcheck defined in the `Dockerfile`:
    ```bash
-   wget --no-verbose --tries=1 --spider http://localhost/ || exit 1
+   wget --no-verbose --tries=1 --spider http://127.0.0.1/ || exit 1
    ```
+   *(Queries IPv4 loopback directly with a 5-second start period, ensuring it passes on Attempt 1 without IPv6 resolution conflicts)*.
 
 ---
 
-### Step 4: Configure Domain & Automatic SSL
-1. In the **General** settings tab of your new application in Coolify:
-   - **Domains**: Enter your desired FQDN (Fully Qualified Domain Name), for example:
-     `https://hawky-breltz.yourdomain.com` (or `http://<your-vps-ip>:8080` for raw IP access).
-2. Traefik will automatically generate a free **Let's Encrypt SSL certificate** and route incoming HTTPS traffic directly to the Alpine Nginx container.
+### Step 4: Configure Custom Subdomain & Automatic SSL
+1. **DNS Setup**:
+   - In your domain registrar (Namecheap, Cloudflare, GoDaddy, etc.), create an **`A` Record**:
+     - **Host / Name**: `bags` (or whatever subdomain you prefer, e.g. `hawky`, `prototype`)
+     - **Value / IPv4 Address**: `<your-vps-ip>`
+     - **TTL**: Auto or 300 seconds
+2. **Coolify Domain Entry**:
+   - In the **General** settings tab of your application in Coolify:
+     - **Domains**: Enter your full HTTPS subdomain, for example:
+       `https://bags.yourdomain.com` (or `https://hawky.yourdomain.com`).
+3. **Catch-All Subdomain Routing**:
+   - The container's `nginx.conf` is configured with `server_name _;` (wildcard catch-all). It accepts any subdomain Host header forwarded by Traefik.
+4. **Automatic SSL**:
+   - Coolify's built-in Traefik reverse proxy will automatically provision a free **Let's Encrypt SSL certificate** and route all incoming traffic over port 443 to container port 80.
 
 ---
 
