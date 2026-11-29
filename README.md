@@ -21,14 +21,14 @@ This repository contains the end-to-end Product Management and Forward-Deployed 
 During the November 26 discovery call between Breltz leadership and the Hawky.ai solutions team:
 - **Aditya Menon (CEO)** reported that while Diwali top-line revenue looked spectacular, the company was "flying blind" as **D2C return rates exploded from a historical 13–14% up to 22–24%** (`[TS 01:21, 02:56, 09:43]`).
 - **Sneha Kulkarni (Performance Marketing Head)** was spending **₹46.2 Lakhs/month** (`[TS 03:12]`) across Meta (`₹28.0L`), Google Ads (`₹9.5L`), Amazon Ads (`₹6.0L`), and Micro-Creators (`₹2.7L`), reporting a dazzling **4.2x Gross ROAS** on Meta Ads Manager while remaining completely blind to the fact that her highest-volume creative was triggering catastrophic returns (`[TS 03:12, 09:53]`).
-- **Farhan Akhtar (Head of Supply Chain & Logistics)** revealed that each returned unit bleeds **₹505 in pure reverse logistics and inspection costs** (`[TS 05:12]`), consuming **₹19.2 Lakhs/month** in direct margin drain and locking up 30.6% of operational working capital.
+- **Farhan Qureshi (Head of Supply Chain & Logistics)** revealed that each returned unit bleeds **₹505 in pure reverse logistics and inspection costs** (`[TS 07:27]`), consuming **₹19.2 Lakhs/month** in direct margin drain and locking up 30.6% of operational working capital.
 - **Pooja Iyer (Head of Brand & Product)** discovered that customers were intentionally buying multiple colors to "sample" them at home (**color bracketing**) and returning bags because 15.6" and 16" laptops strained the zipper tracks (`[TS 10:31, 11:50]`).
 
 ```mermaid
 flowchart LR
     SPEND["Total Monthly Ad Spend<br/>₹46.2 Lakhs [TS 03:12]<br/>(Meta ₹28L • Google ₹9.5L • Amazon ₹6L)"] --> GROSS["Gross Revenue<br/>₹3.80 Cr [TS 00:47]<br/>(Gross ROAS: 4.20x)"]
-    GROSS --> RETURNS["D2C Return Spike<br/>22% - 24% [TS 01:21]<br/>(Benchmark: 13-14% on Amazon)"]
-    RETURNS --> BLEED["Reverse Freight Bleed<br/>₹505 per returned unit [TS 05:12]<br/>(₹19.2 Lakhs/mo Lost Margin)"]
+    GROSS --> RETURNS["D2C Return Spike<br/>22% - 24% [TS 02:56]<br/>(Benchmark: 13-14% on Amazon)"]
+    RETURNS --> BLEED["Reverse Freight Bleed<br/>₹505 per returned unit [TS 07:27]<br/>(₹19.2 Lakhs/mo Lost Margin)"]
     BLEED --> REALIZED["Realized Net ROAS<br/>Collapses to 1.14x!<br/>(30.6% Capital Drag)"]
 
     style RETURNS fill:#fee2e2,stroke:#ef4444,stroke-width:2px
@@ -46,7 +46,7 @@ flowchart LR
 | **2** | **Fabric Metamerism (Color Tone Shift)** | 900D Cordura nylon reflects warm indoor 3000K–4000K commercial light differently than daylight (Sage Green appears olive-grey indoors) `[TS 11:06, 11:15]`. | #2 return reason (31% of returns cite "color doesn't match photo"). |
 | **3** | **Intentional Multi-Color Bracketing** | Customers take advantage of free shipping during festive sales to order Sage Green + Dusty Rose together, keeping one and returning the other `[TS 11:50, 12:02]`. | Multiplies forward and reverse logistics costs on single baskets. |
 | **4** | **Attribution Blindness & Siloed Stack** | Meta CAPI does not receive return/refund webhooks; Shopify last-click attribution masks Meta first-touch responsibility `[TS 08:35, 08:48]`; Unicommerce and Shiprocket do not sync reverse AWBs back to ad creatives. | Sneha scales bleeding ad sets (+₹28L/mo) while believing they are 5x profitable `[TS 09:53]`. |
-| **5** | **Reverse Freight Logistics Bleed** | Two-trip return cycle costs **₹505/unit** (forward ₹185 + reverse ₹195 + warehouse QC ₹75 + repackaging ₹50) `[TS 05:12]`. | ₹19.2 Lakhs/month in cash bleed; 7-day turnaround delays inventory restocking. |
+| **5** | **Reverse Freight Logistics Bleed** | Two-trip return cycle costs **₹505/unit** (forward ₹185 + reverse ₹195 + warehouse QC ₹75 + repackaging ₹50) `[TS 07:27]`. | ₹19.2 Lakhs/month in cash bleed; 7-day turnaround delays inventory restocking. |
 
 ---
 
@@ -169,6 +169,6 @@ docker compose up -d
 | Metric Category | Target Metric | Baseline (Diwali Crisis) | Projected Target | Business Impact |
 |---|---|---|---|---|
 | **North Star** | **D2C Realized Net ROAS** | **1.14x** (Net Loss) | **2.40x+** | Transforms marketing from capital drain to profitable growth engine. |
-| **Operational** | **D2C Return Rate** | **22% – 24%** `[TS 01:21]` | **13% – 14%** (Amazon Parity) `[TS 02:56]` | Saves ~850 units/mo from return cycle; recaptures ₹34 Lakhs/mo GMV. |
-| **Unit Economics** | **Reverse Logistics Cost/Return** | **₹505** `[TS 05:12]` | **₹210** (Same-Trip Swap) | Saves **₹320 per unit**; recovers ₹2.7L/mo in pure freight margin. |
+| **Operational** | **D2C Return Rate** | **22% – 24%** `[TS 02:56]` | **13% – 14%** (Amazon Parity) `[TS 02:56]` | Saves ~850 units/mo from return cycle; recaptures ₹34 Lakhs/mo GMV. |
+| **Unit Economics** | **Reverse Logistics Cost/Return** | **₹505** `[TS 07:27]` | **₹210** (Same-Trip Swap) | Saves **₹320 per unit**; recovers ₹2.7L/mo in pure freight margin. |
 | **Working Capital** | **Capital Drag Ratio** | **30.6%** | **< 12.0%** | Accelerates inventory restock from 7 days down to 24 hours. |
