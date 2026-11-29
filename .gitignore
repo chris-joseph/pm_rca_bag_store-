@@ -1,0 +1,14 @@
+# OS & System Artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Obsidian Workspace Cache (user-specific window & layout state)
+.obsidian/workspace.json
+
+# Scratch & Logs
+*.log
+scratch/
+.system_generated/

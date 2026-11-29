@@ -1,0 +1,535 @@
+DISCOVERY CALL TRANSCRIPT
+Breltz Bags x Hawky.ai Solutions Team
+Video call | Duration: 17 min 24 s
+Auto-generated transcript, lightly cleaned up. Timestamps are approximate.
+
+PARTICIPANTS
+- Aditya Menon, Co-founder & CEO (Breltz)
+- Sneha Kulkarni, Head of Growth & Performance Marketing (Breltz)
+- Farhan Qureshi, Head of Operations & Supply Chain (Breltz)
+- Pooja Iyer, Customer Experience Lead (Breltz)
+- Karan Bhatia, Solutions Lead (Hawky.ai)
+- Meera Nair, Forward Deployed Engineer (Hawky.ai)
+
+TRANSCRIPT
+
+[00:00] Karan Bhatia:
+Hi everyone, thanks for making time. I think we have everyone, right? Aditya, Sneha...
+Farhan, you're there? Okay. And Pooja just joined. Great.
+
+[00:12] Aditya Menon:
+Yeah, we're all here. Sorry, Farhan is dialling in from the warehouse, so if there's
+forklift noise, that's why.
+
+[00:19] Farhan Qureshi:
+[laughs] It's mostly the tape guns. I'll mute when I'm not talking.
+
+[00:24] Karan Bhatia:
+No problem at all. So quick intros from our side. I'm Karan, I lead solutions at Hawky.
+Meera is a forward deployed engineer on my team, she'll be working closely with you if we
+go ahead. Today is honestly just for us to listen. We want to understand the business and
+where it's hurting. No pitch, I promise.
+
+[00:41] Meera Nair:
+Hi all. I'll be taking notes and I'll probably ask a lot of annoying questions about data.
+Apologies in advance.
+
+[00:47] Aditya Menon:
+[laughs] Please do. That's kind of why we're here. Okay, so maybe I'll give the context
+and then the team can jump in. Breltz, we make backpacks. Laptop backpacks, everyday
+commuter bags, a travel range, and we started a small kids' school bag line last year.
+We're based out of Bengaluru, we started in 2019, fully D2C at the start, and now we're on
+Amazon and Myntra also. Last financial year we did about 38 crore in revenue.
+
+[01:16] Karan Bhatia:
+Nice. And what's the split across channels roughly?
+
+[01:19] Aditya Menon:
+Website is the biggest, around 55 percent. Amazon is around 25, Myntra around 12, and the
+remaining 8 is corporate gifting plus a couple of pop-ups we do in malls. Corporate is
+lumpy, it's mostly around Diwali.
+
+[01:36] Karan Bhatia:
+Got it. So what made you reach out now?
+
+[01:39] Aditya Menon:
+Margins. Very simply, margins. Topline is growing, we grew about 40 percent last year. But
+contribution margin has gone from around 22 percent two years ago to about 9 percent now.
+And when I dig into it, the single biggest leak is returns. We're losing a lot of sales to
+returns, and every return also costs us money on top. Reverse pickup, QC, repacking, some
+of it we can't resell. It's like we pay twice.
+
+[02:05] Karan Bhatia:
+What's the return rate today?
+
+[02:07] Aditya Menon:
+Overall it's around 30 percent. Which is crazy for a backpack. It's not like apparel where
+sizes are a problem.
+
+[02:15] Farhan Qureshi:
+Aditya, that 30 includes RTO, no? The dashboard number.
+
+[02:18] Aditya Menon:
+Yeah, yeah, the dashboard number is everything that comes back. Whatever, it's all coming
+back to the warehouse, it's all a loss for us.
+
+[02:25] Meera Nair:
+Just so I understand, RTO meaning the order never got delivered, customer refused or
+wasn't reachable, mostly on cash on delivery?
+
+[02:32] Farhan Qureshi:
+Correct. RTO is mostly COD. Customer refuses at the door or the courier can't reach them.
+That's around, I'd say, 17-18 percent of COD orders. And COD is about 35 percent of
+website orders. Then separately there's customer-initiated returns, after delivery. Those
+are the ones that really hurt because we've already paid forward shipping and then we pay
+reverse.
+
+[02:52] Meera Nair:
+Okay. And do you know the customer-initiated return rate by channel?
+
+[02:56] Farhan Qureshi:
+Roughly. Website is about 21-22 percent. Myntra is the worst, around 31. Amazon is lower,
+around 13-14.
+
+[03:05] Karan Bhatia:
+Interesting that Amazon is so much lower. We'll come back to that. Sneha, can you walk us
+through how you generate demand today?
+
+[03:12] Sneha Kulkarni:
+Sure. So Meta is the biggest. Out of our monthly spend, which is about 45 to 48 lakhs
+depending on the month, Meta is around 28 lakhs. Then Google, search plus Performance Max,
+around 9-10 lakhs. Amazon ads around 6. Then influencers, we work with about 35 to 40
+micro creators every month, mostly barter plus a fee, and each of them gets a discount
+code. And then WhatsApp broadcasts to our existing customers, which is basically free, and
+email, which honestly doesn't do much.
+
+[03:43] Karan Bhatia:
+And on Meta, what does the account look like? Mostly conversion campaigns?
+
+[03:47] Sneha Kulkarni:
+Yes, mostly Advantage+ shopping campaigns optimised for purchase, plus a few manual
+campaigns for new launches. We run a lot of creatives. At any time, maybe 60 to 80 active
+ads. A good chunk is UGC style content. We get the influencers' content and we also have
+an agency that edits ads for us. Static catalogue ads also, but video does better for us.
+
+[04:08] Meera Nair:
+How do you decide which ads to scale?
+
+[04:11] Sneha Kulkarni:
+ROAS, basically. If an ad set is doing above 3x on Meta's reported ROAS, we scale it.
+Below 1.8 for a week, we kill it. Our blended target is around 3. The Commuter 28L ads are
+our best performers by far. Some of them are doing 4.5, 5x. We've been scaling those hard
+since April.
+
+[04:29] Meera Nair:
+And that ROAS, it's the purchase value as Meta reports it, on the day of purchase?
+
+[04:34] Sneha Kulkarni:
+Yes, from the pixel and CAPI. Seven day click, one day view.
+
+[04:38] Meera Nair:
+Okay. Got it.
+
+[04:40] Karan Bhatia:
+Tell me a little more about the Commuter 28L. Is it the hero product?
+
+[04:44] Aditya Menon:
+It's the hero now. It's about 30 percent of website revenue. We launched the second
+version in February. The old one was the Commuter 30, it had a separate laptop sleeve that
+zipped in. The new one is slimmer, more structured, built-in padded compartment. Customers
+asked for something less bulky, so we did that.
+
+[05:02] Pooja Iyer:
+And it's also the one with the most returns, just to say it out loud.
+
+[05:05] Aditya Menon:
+Yeah, that's true. But it's also the one we sell the most, so naturally more returns.
+
+[05:10] Karan Bhatia:
+Pooja, you're on the customer side. What do customers actually say when they return?
+
+[05:14] Pooja Iyer:
+So it depends. On the website, when they raise a return, there's a dropdown. Options are
+'Didn't like the product', 'Size issue', 'Received damaged', 'Wrong item received', and
+'Other'. More than half pick 'Didn't like the product'. Which tells us nothing. Then some
+of them also message us on WhatsApp or email and those go into Freshdesk. In the tickets
+we see things like 'it's smaller than I expected', 'my laptop doesn't fit properly',
+'colour looks different', 'it looked bigger in the video'. But those are free text in
+tickets, they're not connected to the return request in Unicommerce.
+
+[05:48] Meera Nair:
+So the return request and the conversation are two different systems.
+
+[05:51] Pooja Iyer:
+Two, sometimes three. If they call, my team writes a note in a Google Sheet. We don't have
+a good way to link them. We try to put the order ID in the ticket, but people forget.
+
+[06:01] Karan Bhatia:
+Do you have a sense of which of those complaints is most common?
+
+[06:04] Pooja Iyer:
+Honestly, my gut says size and the laptop fit thing come up the most for the Commuter. And
+colour comes up a lot for the Sage Green and the Dusty Rose. But I can't give you a
+number. It's a feeling from reading tickets every day.
+
+[06:17] Aditya Menon:
+See, this is the problem. Everyone has a feeling. Farhan thinks it's quality, Pooja thinks
+it's sizing, Sneha thinks it's COD customers who are not serious. Nobody has a number.
+
+[06:27] Sneha Kulkarni:
+I mean, COD customers are definitely less serious. That's not a feeling.
+
+[06:31] Farhan Qureshi:
+For RTO yes. For returns, I don't know.
+
+[06:34] Karan Bhatia:
+Farhan, why do you think it's quality?
+
+[06:37] Farhan Qureshi:
+So, early this year we changed one of our manufacturers for the Commuter. We moved part of
+the production to a vendor in Ludhiana because the Delhi one couldn't handle the volume.
+So when returns went up around April, my first thought was, okay, the new vendor batches.
+We did a lot of checks.
+
+[06:54] Meera Nair:
+And what did the checks show?
+
+[06:56] Farhan Qureshi:
+That's the annoying part. When the returns come back to the warehouse, our QC team grades
+them. A, B, C. A means unused, tags intact, can be resold as new. Around 75-80 percent of
+the Commuter returns are grade A. Like, they didn't even use it. Zips fine, stitching
+fine. So it's not like they're breaking. Damaged-in-transit is maybe 4-5 percent. So I'm
+not fully sure it's quality anymore, to be honest. But I don't have another explanation.
+
+[07:22] Karan Bhatia:
+That's actually really useful. So most people are sending back a perfectly fine product.
+
+[07:27] Farhan Qureshi:
+Yes. And still it costs us. Reverse pickup is 140 to 180 rupees per order depending on the
+pincode. Then QC, repacking, new poly bag, new tags sometimes. And about 12 percent of
+returned units we can't sell as new, so they go to our seconds sale at like 40 percent
+off. And while it's in reverse transit, which can take 8-10 days, that stock is stuck.
+We've had stock-outs on the website for the Commuter while 300 units were sitting in
+returns.
+
+[07:55] Meera Nair:
+How do you track all of this today? Like, if I wanted to see a single order, from the ad
+click to the return, where would I look?
+
+[08:02] Farhan Qureshi:
+[laughs] You'd need four tabs open.
+
+[08:05] Sneha Kulkarni:
+So the order is in Shopify. Shopify has the UTM if the customer came from a tagged link,
+and we use a post-purchase survey also, 'how did you hear about us'. Then the order goes
+to Unicommerce for fulfilment. Shipping is through Shiprocket. Returns are raised on the
+Shopify returns app, but processed in Unicommerce. Then Farhan's team maintains a weekly
+returns sheet with the QC grade.
+
+[08:27] Meera Nair:
+And Amazon and Myntra?
+
+[08:29] Farhan Qureshi:
+Separate. Amazon we pull reports from Seller Central. Myntra sends a monthly return
+report, which is, I'll be honest, not very detailed. Reason codes are like 'size/fit' or
+'quality' or 'not as described'. We get it after the month closes.
+
+[08:44] Meera Nair:
+Sneha, the UTM in Shopify, how reliable is that for Meta orders?
+
+[08:48] Sneha Kulkarni:
+It's okay. A lot of people click the ad on Instagram, browse, leave, then come back later
+through Google or directly, so the last click is not Meta. And COD orders that come
+through WhatsApp, where Pooja's team helps them place the order, have no UTM at all. So in
+Shopify, maybe 40 percent of orders have a proper source. Meta says it drove way more than
+that.
+
+[09:08] Karan Bhatia:
+And when an order gets returned, does that go back to Meta in any way?
+
+[09:12] Sneha Kulkarni:
+No. Meta gets the purchase event when the order is placed. That's it. We've talked about
+sending refunds, but nobody's set it up. To be honest, I don't even know if it would
+change anything.
+
+[09:22] Meera Nair:
+So Meta thinks every one of those purchases was a success.
+
+[09:25] Sneha Kulkarni:
+Yes. I mean, technically, yes.
+
+[09:28] Aditya Menon:
+Which is also why I don't fully trust the ROAS number. Sneha's dashboard says 3.2x. My P&L
+says something else.
+
+[09:35] Sneha Kulkarni:
+That's not fair, Aditya, the dashboard is correct for what it measures. It's just that we
+can't see returns by campaign. If I could, I would cut the bad ones.
+
+[09:43] Aditya Menon:
+No, I'm not blaming you. I'm saying we're flying blind.
+
+[09:46] Karan Bhatia:
+Totally fair, and this is very common. Let's go a bit deeper on the creatives. Sneha, what
+do the top Commuter ads look like?
+
+[09:53] Sneha Kulkarni:
+So the best one, the one doing 5x, is a UGC video by a creator called Riya. She does a
+'what's in my bag' for office. She's quite petite, so the bag looks really roomy on her.
+She puts in her laptop, a lunch box, a water bottle, a jacket. It's shot on her phone,
+kind of wide, very natural. People love it. The other top one is a carousel where the
+agency did a text overlay, 'Fits up to 16-inch laptops', with a shot of a MacBook going
+in.
+
+[10:20] Meera Nair:
+Is it 16-inch?
+
+[10:22] Sneha Kulkarni:
+The website says 15.6-inch, I think. The agency changed the overlay copy sometime in March
+to make it more punchy. A 16-inch MacBook does go in if you push, I think. Farhan?
+
+[10:31] Farhan Qureshi:
+It goes in, but it's tight. The zip strains a bit. The old Commuter 30 fit 16-inch easily
+because it had more volume. The new one is officially 15.6.
+
+[10:40] Meera Nair:
+Okay. Noted.
+
+[10:42] Karan Bhatia:
+And which MacBook was in the Riya video?
+
+[10:45] Sneha Kulkarni:
+Honestly, I don't know. I'd have to check. It was a small laptop I think, like a 13-inch
+Air.
+
+[10:50] Pooja Iyer:
+That's funny, because I've had at least a few tickets that literally say 'I saw the girl
+put her laptop and lunch box and everything, mine doesn't fit like that'.
+
+[10:57] Sneha Kulkarni:
+But people also love that video. It has the best comments.
+
+[11:00] Karan Bhatia:
+Sure. Both can be true. Let me ask about colours. Pooja, you mentioned Sage Green and
+Dusty Rose.
+
+[11:06] Pooja Iyer:
+Yes. The complaint is 'colour looks different from the pictures'. Sage Green, people say
+it's more grey than green. Dusty Rose, people say it looks more brown in person.
+
+[11:15] Aditya Menon:
+Our product photos are shot in a studio, colour accurate. We spent a lot on that shoot.
+
+[11:20] Sneha Kulkarni:
+The website photos are accurate. But the influencer reels have filters, warm tones, golden
+hour, all that. The Dusty Rose reel by Ananya was shot at sunset in Goa. It looks
+gorgeous.
+
+[11:30] Meera Nair:
+Do those influencer reels run as ads too, or just organic?
+
+[11:33] Sneha Kulkarni:
+Both. We take the best performing organic ones and run them as partnership ads. That reel
+is one of our top Dusty Rose ads.
+
+[11:40] Karan Bhatia:
+And influencer orders come through discount codes?
+
+[11:43] Sneha Kulkarni:
+Yes, each creator has a code. RIYA15, ANANYA15, like that. Fifteen percent off. During
+sales it goes to 20.
+
+[11:50] Pooja Iyer:
+Can I add something? I don't know if it matters. During the big sales, we see a lot of
+people ordering the same bag in two colours. Like the Commuter in black and in sage. And
+then returning one. Returns are free on the website for prepaid orders, so it costs them
+nothing.
+
+[12:05] Aditya Menon:
+We made returns free because conversion went up. That was a growth decision.
+
+[12:09] Meera Nair:
+When did you make that change?
+
+[12:11] Aditya Menon:
+Last year, around Diwali. Conversion went up about 18 percent.
+
+[12:15] Karan Bhatia:
+Do you know what happened to the return rate after that?
+
+[12:18] Aditya Menon:
+It went up, but everything was going up. Sales were going up. We didn't look at it
+separately.
+
+[12:24] Farhan Qureshi:
+Returns definitely went up after Diwali. But that's also normal, gifting season, people
+return gifts.
+
+[12:30] Meera Nair:
+Makes sense. Okay, and Myntra. Why do you think Myntra is at 31 percent?
+
+[12:35] Farhan Qureshi:
+Myntra is just like that, no? Everyone says Myntra returns are high. Customers order five
+things, keep one.
+
+[12:41] Pooja Iyer:
+One thing though. I was checking our Myntra listing last week for a customer complaint,
+and the Commuter listing still has the old photos. With the zip-in laptop sleeve. And I
+think the title still says 30 litres.
+
+[12:52] Aditya Menon:
+Seriously? We updated that, no?
+
+[12:54] Sneha Kulkarni:
+We updated Amazon. Myntra catalogue changes take time, you have to raise a ticket with the
+category team. I thought the agency did it.
+
+[13:01] Aditya Menon:
+Okay, someone please check that after this call.
+
+[13:04] Pooja Iyer:
+I'll send you the screenshot.
+
+[13:06] Karan Bhatia:
+And Amazon at 13-14 percent. Anything different about how people buy there?
+
+[13:11] Sneha Kulkarni:
+Amazon has a lot of reviews, like 2,400 reviews on the Commuter. There's a customer photo
+section. And the listing has a dimension image with a size comparison, a person standing
+with the bag. We don't have that on the website, we just have the dimensions in text, in
+centimetres, inside the 'Specifications' tab.
+
+[13:28] Meera Nair:
+Interesting. Okay.
+
+[13:30] Karan Bhatia:
+Let's talk a bit about what you've tried so far.
+
+[13:33] Aditya Menon:
+We tried a few things. We added a 'size guide' to the website, but it's a PDF, honestly I
+don't think anyone opens it. We tried asking for a reason on WhatsApp after the return,
+nobody replies. We tried making COD more expensive, a 49 rupee COD fee. RTO went down a
+bit but conversion also went down, so we're not sure it was worth it.
+
+[13:52] Sneha Kulkarni:
+And we tried excluding some pincodes with high RTO from ads. That helped RTO a bit.
+
+[13:57] Farhan Qureshi:
+And I pushed for a stricter QC at the vendor, which we did. But like I said, most returns
+are unused, so that didn't move anything.
+
+[14:04] Meera Nair:
+Do you have any analysis of returns by SKU, by colour, by channel? Even in a spreadsheet?
+
+[14:09] Farhan Qureshi:
+By SKU yes, from the weekly sheet. Commuter 28L Black is the most returned in absolute
+numbers. In percentage, I think Commuter Sage and Dusty Rose are the highest, then the
+Voyager 40L duffle backpack. The school bags almost never come back.
+
+[14:23] Meera Nair:
+School bags. Who buys those, parents?
+
+[14:26] Pooja Iyer:
+Mostly parents. And mostly repeat customers, through WhatsApp broadcasts. They already
+know our quality.
+
+[14:32] Meera Nair:
+And do you know the return rate for repeat customers versus first-time customers?
+
+[14:36] Farhan Qureshi:
+No. We don't have that cut.
+
+[14:38] Sneha Kulkarni:
+I'd guess repeat customers return much less. But I don't know.
+
+[14:41] Karan Bhatia:
+And by ad, or by creative? Even directionally?
+
+[14:44] Sneha Kulkarni:
+No. That's the gap. I can tell you which ad drove which purchase, roughly, from Meta.
+Farhan can tell you which order got returned. But nobody has joined the two. The order IDs
+don't exist in Meta.
+
+[14:56] Karan Bhatia:
+Right.
+
+[14:57] Meera Nair:
+One question on the post-purchase survey. What are the options?
+
+[15:01] Sneha Kulkarni:
+Instagram, Facebook, Google, YouTube, Friend or family, Influencer, Other. About 60
+percent of people answer.
+
+[15:08] Meera Nair:
+So 'Influencer' and 'Instagram' could be the same thing for a lot of people.
+
+[15:12] Sneha Kulkarni:
+Yeah. It's messy.
+
+[15:14] Karan Bhatia:
+Okay. Aditya, if we fast forward six months, what does success look like for you?
+
+[15:19] Aditya Menon:
+Two things. First, I want to know, with numbers, why people are returning. Which product,
+which channel, which ad, which customer type. I don't want gut feelings in our Monday
+meeting. Second, I want to act on it. I want customer-initiated returns on the website
+below 12 percent in two quarters, and contribution margin back to at least 18. And I don't
+want to do it by just killing growth. If the answer is 'spend less on ads', that's not an
+answer.
+
+[15:44] Sneha Kulkarni:
+And for me, I want to know which ads are actually profitable after returns. Right now I'm
+optimising for something that may be wrong.
+
+[15:51] Farhan Qureshi:
+And for me, honestly, I want fewer bags coming back to my warehouse. My team spends almost
+half their week on returns.
+
+[15:57] Pooja Iyer:
+For me, I'd love to know why someone is about to return before they return it. Sometimes
+it's a misunderstanding. Like the laptop thing, sometimes the laptop does fit, they just
+haven't used the right compartment. If we catch them early, we can save it. And we also
+need a better way to collect the reason, the dropdown is useless.
+
+[16:15] Karan Bhatia:
+This is super helpful. Meera, anything else you want to ask before we wrap?
+
+[16:19] Meera Nair:
+A couple of quick ones. Sneha, how often do creatives change? Like, who approves the copy
+on the ads?
+
+[16:25] Sneha Kulkarni:
+New creatives every week. The agency proposes, I approve, usually on a WhatsApp group.
+Product team doesn't really check the ad copy. Honestly we're moving too fast for that.
+
+[16:35] Meera Nair:
+And Farhan, the weekly returns sheet, does it have the order ID?
+
+[16:38] Farhan Qureshi:
+Yes, order ID, SKU, colour, return reason from the dropdown, QC grade, date received. Not
+the channel, but you can match the order ID with Shopify.
+
+[16:47] Meera Nair:
+Perfect. And last one. Aditya, what data are you comfortable sharing with us for a pilot?
+
+[16:52] Aditya Menon:
+Shopify, the returns sheet, Meta ads account read access, Freshdesk export. Amazon and
+Myntra reports we can download. Whatever you need. Just tell me what's the minimum to get
+started.
+
+[17:02] Karan Bhatia:
+Great. So here's what we'll do. Meera and I will go back, look at what we heard, and come
+back with how we'd approach it. Probably early next week. We'll send a short list of the
+data we'd need.
+
+[17:12] Aditya Menon:
+Sounds good. And please, be blunt with us. If we're doing something stupid, tell us.
+
+[17:16] Karan Bhatia:
+[laughs] We will. Thanks everyone, this was really helpful. Farhan, good luck with the
+tape guns.
+
+[17:21] Farhan Qureshi:
+[laughs] Thanks. Bye.
+
+-- End of transcript --
